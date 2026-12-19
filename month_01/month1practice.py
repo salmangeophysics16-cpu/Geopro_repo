@@ -1,3 +1,4 @@
-name = 'salman'
-print("name")
-editing file online to check whether it shows on local vs
+import pandas
+
+name = input("Enter your name: Salman")
+print("Hello, " + name + "! Welcome to the practice session.")
