@@ -1,2 +1,2 @@
-# Geopro_roadmap
+# Geopro_repo
 A single repository for all monthly projects of Geophysical Programming Roadmap. Contain separate sub-folders for each monthly project
